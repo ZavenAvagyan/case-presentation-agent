@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build outputs & caches
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Environment & local files
+.env
+.env.*
+!.env.example
+
+# macOS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.log
